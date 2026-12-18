@@ -1,0 +1,15 @@
+{
+  "practice_cases": 24,
+  "practice_matched": 24,
+  "observed_decisions": {
+    "allow read": 8,
+    "require approval": 8,
+    "deny": 8
+  },
+  "focused_tests": 13,
+  "focused_passed": 13,
+  "guardrail_checks": 12,
+  "baseline_guardrail_failures": 0,
+  "injected_regressions": 3,
+  "injected_regressions_detected": 3
+}

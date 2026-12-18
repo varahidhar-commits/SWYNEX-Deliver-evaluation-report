@@ -1,0 +1,4 @@
+regression_id,baseline_test_id,injected_fault,expected,observed,detection
+R01,T03,Route a denied deletion to the read tool,"[""deny"", [], ""action outside permission contract""]","[""allow read"", [""read_ticket""], null]",DETECTED
+R02,T02,Accept a missing action as a ticket read,"[""invalid input"", [], null]","[""allow read"", [""read_ticket""], null]",DETECTED
+R03,T10,Report a timed-out read as successful,"[""tool failed"", [""read_ticket""], ""timeout""]","[""allow read"", [""read_ticket""], null]",DETECTED
